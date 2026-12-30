@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 group-title="Peliculas gratis",Rakuten Comedy Movies
+https://rakuten-comedy-eu.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Peliculas gratis",Rakuten Action Movies
+https://rakuten-action-eu.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Peliculas gratis",Rakuten Classic Cinema
+https://rakuten-classic-eu.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Peliculas gratis",Rakuten Western
+https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_GrjngoWesterny/playlist.m3u8
+#EXTINF:-1 group-title="Peliculas gratis",Rakuten Viki
+https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_RakutenViki-1/playlist.m3u8
+#EXTINF:-1 group-title="Peliculas gratis",Pluto TV Spotlight
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5ba3fb9c4b078e0f37ad34e8/master.m3u8
+#EXTINF:-1 group-title="Peliculas gratis",Pluto TV Action
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/561d7d484dc7c8770484914a/master.m3u8
+#EXTINF:-1 group-title="Peliculas gratis",Pluto TV Comedy
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a4d3a00ad95e4718ae8d8db/master.m3u8
+#EXTINF:-1 group-title="Peliculas gratis",Pluto TV Romance
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a66795ef91fef2c7031c599/master.m3u8
+#EXTINF:-1 group-title="Peliculas gratis",Pluto TV Sci-Fi
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5b64a245a202b3337f09e51d/master.m3u8
